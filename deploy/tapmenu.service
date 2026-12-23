@@ -7,7 +7,7 @@ User=root
 WorkingDirectory=/var/www/tapmenu/backend
 ExecStart=/var/www/tapmenu/backend/.venv/bin/gunicorn \
     --workers 3 \
-    --bind unix:/run/tapmenu.sock \
+    --bind 127.0.0.1:8010 \
     config.wsgi:application
 Restart=always
 RestartSec=3
