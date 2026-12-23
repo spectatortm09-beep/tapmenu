@@ -1,0 +1,36 @@
+{
+  "logos": {
+    "zerna": "logos/zerna.webp",
+    "ogon-lavash": "logos/ogon-lavash.webp",
+    "amber-lounge": "logos/amber-lounge.webp"
+  },
+  "items": {
+    "zerna": {
+      "Капучино": "items/zerna_1.webp",
+      "Айс цитрус-кофе": "items/zerna_2.webp",
+      "Раф лавандовый": "items/zerna_3.webp",
+      "Матча-латте": "items/zerna_4.webp",
+      "Миндальный круассан": "items/zerna_5.webp",
+      "Булочка с кардамоном": "items/zerna_6.webp",
+      "Панкейки с ягодами": "items/zerna_7.webp",
+      "Скрэмбл с авокадо": "items/zerna_8.webp"
+    },
+    "ogon-lavash": {
+      "Шаурма на углях с курицей": "items/ogon-lavash_9.webp",
+      "Острая шаурма с говядиной": "items/ogon-lavash_10.webp",
+      "Фалафель-ролл": "items/ogon-lavash_11.webp",
+      "Двойной смэш-чизбургер": "items/ogon-lavash_12.webp",
+      "Бургер Чипотле": "items/ogon-lavash_13.webp",
+      "Ролл Филадельфия с лососем": "items/ogon-lavash_14.webp",
+      "Домашний лимонад манго-маракуйя": "items/ogon-lavash_15.webp"
+    },
+    "amber-lounge": {
+      "Дымный Олд Фэшн": "items/amber-lounge_16.webp",
+      "Шафран & Цитрус (б/а)": "items/amber-lounge_17.webp",
+      "Золотой час": "items/amber-lounge_18.webp",
+      "Ночной янтарь": "items/amber-lounge_19.webp",
+      "Брускетта с лососем и каперсами": "items/amber-lounge_20.webp",
+      "Трюфельный картофель с пармезаном": "items/amber-lounge_21.webp"
+    }
+  }
+}
